@@ -100,11 +100,11 @@ def architecture(p):
 
 
 def timeline(p):
-    b=panel(p,900,242)+heading(p,'03 / JOURNEY','Professional timeline','KIFPOOL.ME  /  Mashhad, Iran')
+    b=panel(p,900,242)+heading(p,'03 / JOURNEY','Developer journey','Professional experience / Personal projects')
     b+=line(45,115,45,213,p['line'],'stroke-width="2"')
-    for y,k,t,s in [(123,'JAN 2025 — PRESENT','Full-Stack Developer','Production services, blockchain integrations, swap infrastructure'),(190,'2024 — Present','Independent Developer','Personal projects · continuous learning and product exploration')]:
+    for y,k,t,s in [(123,'JAN 2025 — PRESENT','Full-Stack Developer · KIFPOOL.ME','Production services, blockchain integrations, swap infrastructure'),(190,'PERSONAL PROJECTS','Independent Developer','Personal projects, backend development and continuous learning')]:
         b+=f'<circle cx="45" cy="{y}" r="6" fill="{p["accent"]}"/>'+text(64,y-9,k,12,p['accent'],700)+text(64,y+12,t,19,p['text'],700)+text(64,y+33,s,15,p['muted'])
-    return svg(900,242,b,'KIFPOOL.ME professional timeline: Full-Stack Developer since January 2025; Independent Developer April 2024 to August 2025')
+    return svg(900,242,b,'Developer journey: Full-Stack Developer at KIFPOOL.ME and Independent Developer for personal projects')
 
 
 def project(p,name,lang,meta):

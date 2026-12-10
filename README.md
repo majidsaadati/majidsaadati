@@ -43,7 +43,7 @@ I care about reliable systems, maintainable architecture and thoughtful integrat
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg">
-  <img src="./assets/timeline-dark.svg" alt="Professional timeline at KIFPOOL.ME: Full-Stack Developer and Support Specialist" width="100%">
+  <img src="./assets/timeline-dark.svg" alt="Professional timeline at KIFPOOL.ME: Full-Stack Developer and Independent Developer" width="100%">
 </picture>
 </div>
 

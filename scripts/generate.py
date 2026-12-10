@@ -67,7 +67,7 @@ def header(p,active=None):
     # restrained geometric connection motif
     for x,y,xx,yy in [(630,0,700,70),(700,70,850,70),(850,70,900,20),(700,70,670,105),(670,105,670,170),(900,180,850,130),(850,130,850,70)]:
         b+=line(x,y,xx,yy,p['line'], 'stroke-width="1.5"')+f'<circle cx="{xx}" cy="{yy}" r="3" fill="{p["accent"]}" opacity=".55"/>'
-    b+='</g>'+rect(28,24,176,26,p['panel2'],p['line'],13)+f'<circle class="pulse" cx="43" cy="37" r="4" fill="{p["accent"]}"/>'+text(55,41,'ENGINEERING PORTFOLIO',10,p['accent'],700,extra='letter-spacing="1"')
+    b+='</g>'+rect(28,24,218,26,p['panel2'],p['line'],13)+f'<circle class="pulse" cx="43" cy="37" r="4" fill="{p["accent"]}"/>'+text(55,41,'ENGINEERING PORTFOLIO',10,p['accent'],700,extra='letter-spacing="1"')
     b+=text(32,112,'Majid Saadati.',54,p['text'],700)+text(34,146,'Full-Stack Developer at KIFPOOL.ME',23,p['accent'],500)
     b+=line(34,166,614,166,p['line'])+text(34,191,'BACKEND ENGINEERING   /   BLOCKCHAIN   /   FINTECH',13,p['muted'],700,extra='letter-spacing="1"')+text(34,219,'Mashhad, Iran  •  Reliability by design',15,p['muted'])
     b+=pixel_cat(p,748,121,active)

@@ -30,35 +30,18 @@
 
 ## 01 / About Me
 
-I'm **Majid Saadati**, a Full-Stack Developer specializing in backend engineering, blockchain infrastructure, and financial technology.
+I'm **Majid Saadati**, a Full-Stack Developer at **[KIFPOOL.ME](https://kifpool.me)**, specializing in backend engineering, blockchain infrastructure, and financial technology.
 
-Currently working at **[KIFPOOL.ME](https://kifpool.me)**, developing and maintaining production-level services within the cryptocurrency and FinTech ecosystem.
+My work focuses on building reliable, maintainable, and scalable production-level software systems.
 
-My engineering approach emphasizes reliability, performance, maintainability, and scalable software architecture.
+| | |
+| :--- | :--- |
+| **Current Role** | Full-Stack Developer |
+| **Company** | KIFPOOL.ME |
+| **Specialization** | Backend, Blockchain & FinTech |
+| **Interests** | Distributed Systems & System Design |
+| **Location** | Mashhad, Iran |
 
-```typescript
-const developer = {
-  name: "Majid Saadati",
-  role: "Full-Stack Developer",
-  company: "KIFPOOL.ME",
-  location: "Mashhad, Iran",
-
-  expertise: {
-    backend: ["NestJS", "Node.js", "TypeScript"],
-    frontend: ["React", "Vue.js"],
-    database: ["PostgreSQL", "Redis"],
-    infrastructure: ["Docker", "Git"]
-  },
-
-  domains: ["Blockchain", "FinTech", "Automation"],
-
-  interests: [
-    "Distributed Systems",
-    "System Design",
-    "Scalable Backend Architecture"
-  ]
-};
-```
 
 <!-- ==================== STACK ==================== -->
 

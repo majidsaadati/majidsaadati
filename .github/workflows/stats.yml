@@ -1,70 +1,42 @@
-
-name: Update Profile Assets
+name: Update Midnight Glass Profile
 
 on:
   schedule:
-    - cron: "0 3 * * *"
+    - cron: '17 3 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: profile-assets
+  group: midnight-glass-profile
   cancel-in-progress: false
 
 jobs:
   generate:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 45
     steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
 
-      - name: Checkout Repository
-        uses: actions/checkout@v6
-
-      - name: Create Profile Directory
-        run: mkdir -p profile
-
-      - name: Generate GitHub Statistics
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: stats
-          options: username=majidsaadati&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - name: Generate Top Languages
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=majidsaadati&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9
-          path: profile/languages.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - name: Generate Contribution Snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: majidsaadati
-          outputs: |
-            profile/snake-dark.svg?palette=github-dark&color_snake=#A78BFA&color_dots=#161B22,#0C3762,#145DA0,#2089DD,#38BDF8
-            profile/snake-light.svg?palette=github-light&color_snake=#7C3AED&color_dots=#EBEDF0,#BAE6FD,#7DD3FC,#0EA5E9,#0369A1
-
+      - name: Build profile SVG assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_READ_TOKEN: ${{ secrets.PROFILE_READ_TOKEN }}
+          PROFILE_EXTRA_REPOS: ${{ secrets.PROFILE_EXTRA_REPOS }}
+          WAKATIME_ACCESS_TOKEN: ${{ secrets.WAKATIME_ACCESS_TOKEN }}
+        run: python3 scripts/generate.py
 
-      - name: Commit and Push Generated Assets
+      - name: Publish generated assets
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add profile/
-
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/
           if git diff --cached --quiet; then
-            echo "No changes to commit."
+            echo 'No asset changes.'
           else
-            git commit -m "chore: update profile assets"
+            git commit -m 'chore: refresh Midnight Glass profile assets'
             git pull --rebase
             git push
           fi

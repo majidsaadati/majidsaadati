@@ -1,140 +1,106 @@
-
-<!-- ==================== HEADER ==================== -->
-
-<div align="center">
-
-<img src="./assets/header.svg" width="100%" alt="Majid Saadati"/>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/majidsaadati">
-  <img src="https://img.shields.io/badge/LinkedIn-0B2239?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/>
-</a>
-<a href="https://t.me/Majidsaadatii">
-  <img src="https://img.shields.io/badge/Telegram-0B2239?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram"/>
-</a>
-<a href="https://x.com/MajidSaadatii">
-  <img src="https://img.shields.io/badge/X-0B2239?style=for-the-badge&logo=x&logoColor=38BDF8" alt="X"/>
-</a>
-<a href="https://kifpool.me">
-  <img src="https://img.shields.io/badge/KIFPOOL.ME-0B2239?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="KIFPOOL.ME"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=majidsaadati&label=PROFILE+VIEWS&color=0369A1&style=flat-square" alt="Profile views"/>
-
-</div>
-
-<!-- ==================== ABOUT ==================== -->
-
-## 01 / About Me
-
-I'm **Majid Saadati**, a Full-Stack Developer at **[KIFPOOL.ME](https://kifpool.me)**, specializing in backend engineering, blockchain infrastructure, and financial technology.
-
-My work focuses on building reliable, maintainable, and scalable production-level software systems.
-
-| | |
-| :--- | :--- |
-| **Current Role** | Full-Stack Developer |
-| **Company** | KIFPOOL.ME |
-| **Specialization** | Backend, Blockchain & FinTech |
-| **Interests** | Distributed Systems & System Design |
-| **Location** | Mashhad, Iran |
-
-
-<!-- ==================== STACK ==================== -->
-
-## 02 / Technology Stack
+<!-- Midnight Glass / Engineering Edition — Majid Saadati -->
 
 <div align="center">
-
-**Languages & Frameworks**
-
-<img src="https://skillicons.dev/icons?i=ts,js,nestjs,nodejs,react,vue,html,css&theme=dark&perline=8" alt="Languages and frameworks"/>
-
-<br/><br/>
-
-**Databases, Infrastructure & Tools**
-
-<img src="https://skillicons.dev/icons?i=postgres,redis,docker,git,github&theme=dark&perline=8" alt="Databases and infrastructure"/>
-
-</div>
-
-<!-- ==================== EXPERTISE ==================== -->
-
-## 03 / Engineering & Experience
-
-### Full-Stack Developer @ KIFPOOL.ME
-
-`January 2025 — Present`
-
-Developing and maintaining software solutions across cryptocurrency infrastructure, operational systems, and financial technology.
-
-| Engineering Domain | Responsibilities |
-| :--- | :--- |
-| **Backend Engineering** | Production services, REST APIs and backend architecture |
-| **Blockchain Infrastructure** | Multi-network integrations and token data synchronization |
-| **Swap Infrastructure** | Cryptocurrency swaps, smart routing and aggregator integrations |
-| **Operational Platforms** | Administrative dashboards and transaction monitoring |
-| **Service Automation** | Message relay services, automated workflows and image generation |
-| **System Reliability** | Performance, scalability and maintainability |
-
-### Engineering Principles
-
-- Clean and maintainable software architecture
-- Reliable and scalable backend services
-- Efficient integration between systems
-- Automation of repetitive operational processes
-- Continuous improvement of production services
-
-<!-- ==================== STATS ==================== -->
-
-## 04 / GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="./profile/stats.svg" alt="GitHub statistics"/>
-<img width="49%" src="./profile/languages.svg" alt="Most used languages"/>
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=majidsaadati&theme=github-dark-blue&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub streak"/>
-
-</div>
-
-<!-- ==================== CONTRIBUTIONS ==================== -->
-
-## 05 / Contribution Activity
-
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="./profile/snake-light.svg"/>
-  <img alt="GitHub contribution snake" src="./profile/snake-dark.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img src="./assets/header-dark.svg" alt="Majid Saadati — Full-Stack Developer at KIFPOOL.ME" width="100%">
 </picture>
-
 </div>
-
-<!-- ==================== CONNECT ==================== -->
-
-## 06 / Connect With Me
 
 <div align="center">
 
-**Software Engineering · Blockchain · FinTech**
+[LinkedIn](https://www.linkedin.com/in/majidsaadati) · [Telegram](https://t.me/Majidsaadatii) · [X](https://x.com/MajidSaadatii) · [KIFPOOL.ME](https://kifpool.me)
 
-Building reliable software and exploring scalable system architecture.
+</div>
 
-[LinkedIn](https://www.linkedin.com/in/majidsaadati) · [Telegram](https://t.me/Majidsaadatii) · [X](https://x.com/MajidSaadatii)
+## About
 
-<br/>
+I build and maintain production software at **KIFPOOL.ME**, with a focus on backend engineering, blockchain infrastructure and financial technology. My work spans multi-network cryptocurrency swaps, aggregator integrations, token data synchronization, operational dashboards and service automation.
 
-<sub>Designed & maintained by Majid Saadati</sub>
+I care about reliable systems, maintainable architecture and thoughtful integration between services.
 
-<br/><br/>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img src="./assets/stack-dark.svg" alt="Engineering toolkit: TypeScript, JavaScript, NestJS, Node.js, React, Vue.js, PostgreSQL, MongoDB, Redis, Docker, Git, GitHub and REST APIs" width="100%">
+</picture>
+</div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050B16,50:0B2447,100:0369A1&height=90&section=footer" alt="Footer"/>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg">
+  <img src="./assets/architecture-dark.svg" alt="Conceptual engineering skills diagram" width="100%">
+</picture>
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg">
+  <img src="./assets/timeline-dark.svg" alt="Professional timeline at KIFPOOL.ME: Full-Stack Developer and Support Specialist" width="100%">
+</picture>
+</div>
+
+## 04 / Selected projects
+
+<div align="center">
+<a href="https://github.com/majidsaadati/AirBattery">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-AirBattery-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/project-AirBattery-light.svg">
+  <img src="./assets/project-AirBattery-dark.svg" alt="AirBattery — Rust public repository" width="48%">
+</picture>
+</a>
+<a href="https://github.com/majidsaadati/borj">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-borj-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/project-borj-light.svg">
+  <img src="./assets/project-borj-dark.svg" alt="borj — HTML public repository" width="48%">
+</picture>
+</a>
+<br>
+<a href="https://github.com/majidsaadati/dapp">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-dapp-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/project-dapp-light.svg">
+  <img src="./assets/project-dapp-dark.svg" alt="dapp — HTML public repository" width="48%">
+</picture>
+</a>
+<a href="https://github.com/majidsaadati/massenger---typescript">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-massenger---typescript-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/project-massenger---typescript-light.svg">
+  <img src="./assets/project-massenger---typescript-dark.svg" alt="massenger---typescript — TypeScript public repository" width="48%">
+</picture>
+</a>
+<br>
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/analytics-light.svg">
+  <img src="./assets/analytics-dark.svg" alt="Developer analytics: contributions, deduplicated all-branch commits, WakaTime coding time and average" width="100%">
+</picture>
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/landscape-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/landscape-light.svg">
+  <img src="./assets/landscape-dark.svg" alt="3D GitHub contribution calendar" width="100%">
+</picture>
+</div>
+
+<sub>All-branch commits cover the current branch histories of scanned repositories only; shared commit SHAs are counted once. Contributions follow GitHub calendar rules. WakaTime measures tracked editor activity, not total working hours. Missing metrics are shown as —.</sub>
+
+<div align="center">
+
+**Midnight Glass / Engineering Edition**
+
+Backend Engineering · Blockchain · FinTech
 
 </div>

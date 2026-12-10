@@ -1,158 +1,157 @@
 
-<!-- HEADER -->
+<!-- ==================== HEADER ==================== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B2447,100:007BFF&height=220&section=header&text=MAJID%20SAADATI&fontSize=45&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Engineering%20%7C%20Blockchain%20%7C%20FinTech&descSize=15&descAlignY=60&animation=fadeIn"/>
-
-<a href="https://github.com/majidsaadati">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Full-Stack+Developer;Backend+Engineering;Blockchain+%26+FinTech;Building+Scalable+Systems" alt="Typing SVG" />
-</a>
+<img src="./assets/header.svg" width="100%" alt="Majid Saadati"/>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/majidsaadati">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0B2239?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/>
 </a>
 <a href="https://t.me/Majidsaadatii">
-  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Telegram-0B2239?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram"/>
 </a>
 <a href="https://x.com/MajidSaadatii">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+  <img src="https://img.shields.io/badge/X-0B2239?style=for-the-badge&logo=x&logoColor=38BDF8" alt="X"/>
 </a>
 <a href="https://kifpool.me">
-  <img src="https://img.shields.io/badge/KIFPOOL.ME-0066FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  <img src="https://img.shields.io/badge/KIFPOOL.ME-0B2239?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="KIFPOOL.ME"/>
 </a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=majidsaadati&label=PROFILE+VIEWS&color=0369A1&style=flat-square" alt="Profile views"/>
 
 </div>
 
----
+<!-- ==================== ABOUT ==================== -->
 
-## About Me
+## 01 / About Me
 
-I'm Majid Saadati, a Full-Stack Developer with a strong focus on backend engineering, blockchain infrastructure, and financial technology.
+I'm **Majid Saadati**, a Full-Stack Developer specializing in backend engineering, blockchain infrastructure, and financial technology.
 
-Currently working at **KIFPOOL.ME**, developing and maintaining production-level services across the cryptocurrency and FinTech ecosystem.
+Currently working at **[KIFPOOL.ME](https://kifpool.me)**, developing and maintaining production-level services within the cryptocurrency and FinTech ecosystem.
 
-I focus on building reliable, maintainable, and scalable software systems, with a particular interest in distributed systems and backend architecture.
+My engineering approach emphasizes reliability, performance, maintainability, and scalable software architecture.
 
 ```typescript
-const majid = {
+const developer = {
+  name: "Majid Saadati",
   role: "Full-Stack Developer",
   company: "KIFPOOL.ME",
   location: "Mashhad, Iran",
-  languages: ["TypeScript", "JavaScript"],
-  backend: ["NestJS", "Node.js"],
-  frontend: ["React", "Vue.js"],
-  databases: ["PostgreSQL", "Redis"],
-  infrastructure: ["Docker", "Git"],
-  domains: ["Blockchain", "FinTech"],
+
+  expertise: {
+    backend: ["NestJS", "Node.js", "TypeScript"],
+    frontend: ["React", "Vue.js"],
+    database: ["PostgreSQL", "Redis"],
+    infrastructure: ["Docker", "Git"]
+  },
+
+  domains: ["Blockchain", "FinTech", "Automation"],
+
   interests: [
     "Distributed Systems",
-    "Backend Architecture",
     "System Design",
-    "Automation"
+    "Scalable Backend Architecture"
   ]
 };
 ```
 
----
+<!-- ==================== STACK ==================== -->
 
-## Technical Stack
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=ts,js,html,css&theme=dark"/>
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=nestjs,nodejs&theme=dark"/>
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=react,vue&theme=dark"/>
-
-### Databases & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=postgres,redis,docker&theme=dark"/>
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github&theme=dark"/>
-
-</div>
-
----
-
-## Engineering Focus
-
-| Domain | Focus |
-|:---|:---|
-| Backend Engineering | Scalable services and REST APIs |
-| Blockchain | Multi-network integrations and token data |
-| FinTech | Cryptocurrency swap infrastructure |
-| System Architecture | Reliability and maintainability |
-| Automation | Service automation and API integrations |
-| Full-Stack Development | Administrative platforms and dashboards |
-| Distributed Systems | Data synchronization and service communication |
-
----
-
-## Professional Experience
-
-### Full-Stack Developer — KIFPOOL.ME
-
-**January 2025 — Present**
-
-- Developing and maintaining cryptocurrency swap infrastructure.
-- Integrating blockchain networks and third-party aggregators.
-- Maintaining automated token data synchronization services.
-- Developing transaction tracking and operational dashboards.
-- Building and maintaining message relay services.
-- Developing automated image generation services.
-- Improving system reliability, scalability, and maintainability.
-
-**Technologies:** NestJS, Node.js, TypeScript, JavaScript, Vue.js, REST APIs and Blockchain Technologies.
-
----
-
-## GitHub Statistics
+## 02 / Technology Stack
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=majidsaadati&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8"/>
+**Languages & Frameworks**
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=majidsaadati&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8"/>
+<img src="https://skillicons.dev/icons?i=ts,js,nestjs,nodejs,react,vue,html,css&theme=dark&perline=8" alt="Languages and frameworks"/>
 
-<br/>
+<br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=majidsaadati&theme=github-dark-blue&hide_border=true"/>
+**Databases, Infrastructure & Tools**
+
+<img src="https://skillicons.dev/icons?i=postgres,redis,docker,git,github&theme=dark&perline=8" alt="Databases and infrastructure"/>
 
 </div>
 
----
+<!-- ==================== EXPERTISE ==================== -->
 
-## Contribution Activity
+## 03 / Engineering & Experience
+
+### Full-Stack Developer @ KIFPOOL.ME
+
+`January 2025 — Present`
+
+Developing and maintaining software solutions across cryptocurrency infrastructure, operational systems, and financial technology.
+
+| Engineering Domain | Responsibilities |
+| :--- | :--- |
+| **Backend Engineering** | Production services, REST APIs and backend architecture |
+| **Blockchain Infrastructure** | Multi-network integrations and token data synchronization |
+| **Swap Infrastructure** | Cryptocurrency swaps, smart routing and aggregator integrations |
+| **Operational Platforms** | Administrative dashboards and transaction monitoring |
+| **Service Automation** | Message relay services, automated workflows and image generation |
+| **System Reliability** | Performance, scalability and maintainability |
+
+### Engineering Principles
+
+- Clean and maintainable software architecture
+- Reliable and scalable backend services
+- Efficient integration between systems
+- Automation of repetitive operational processes
+- Continuous improvement of production services
+
+<!-- ==================== STATS ==================== -->
+
+## 04 / GitHub Analytics
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=majidsaadati&bg_color=0d1117&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true"/>
+<img width="49%" src="./profile/stats.svg" alt="GitHub statistics"/>
+<img width="49%" src="./profile/languages.svg" alt="Most used languages"/>
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=majidsaadati&theme=github-dark-blue&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub streak"/>
 
 </div>
 
----
+<!-- ==================== CONTRIBUTIONS ==================== -->
 
-## Connect With Me
+## 05 / Contribution Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/snake-light.svg"/>
+  <img alt="GitHub contribution snake" src="./profile/snake-dark.svg" width="100%"/>
+</picture>
+
+</div>
+
+<!-- ==================== CONNECT ==================== -->
+
+## 06 / Connect With Me
 
 <div align="center">
 
 **Software Engineering · Blockchain · FinTech**
 
-[LinkedIn](https://www.linkedin.com/in/majidsaadati) • [Telegram](https://t.me/Majidsaadatii) • [X](https://x.com/MajidSaadatii)
+Building reliable software and exploring scalable system architecture.
 
-<img src="https://komarev.com/ghpvc/?username=majidsaadati&label=Profile%20Views&color=007BFF&style=flat-square"/>
+[LinkedIn](https://www.linkedin.com/in/majidsaadati) · [Telegram](https://t.me/Majidsaadatii) · [X](https://x.com/MajidSaadatii)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B2447,100:007BFF&height=120&section=footer"/>
+<br/>
+
+<sub>Designed & maintained by Majid Saadati</sub>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050B16,50:0B2447,100:0369A1&height=90&section=footer" alt="Footer"/>
 
 </div>

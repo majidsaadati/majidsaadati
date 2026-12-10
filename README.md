@@ -86,7 +86,7 @@ I care about reliable systems, maintainable architecture and thoughtful integrat
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/analytics-light.svg">
-  <img src="./assets/analytics-dark.svg" alt="Developer analytics: contributions, deduplicated all-branch commits, WakaTime coding time and average" width="100%">
+  <img src="./assets/analytics-dark.svg" alt="Developer analytics: contributions, deduplicated all-branch commits" width="100%">
 </picture>
 </div>
 
@@ -98,7 +98,7 @@ I care about reliable systems, maintainable architecture and thoughtful integrat
 </picture>
 </div>
 
-<sub>All-branch commits cover the current branch histories of scanned repositories only; shared commit SHAs are counted once. Contributions follow GitHub calendar rules. WakaTime measures tracked editor activity, not total working hours. Missing metrics are shown as —.</sub>
+<sub>All-branch commits cover the current branch histories of scanned repositories only; shared commit SHAs are counted once. Contributions follow GitHub calendar rules. Missing metrics are shown as —.</sub>
 
 <div align="center">
 

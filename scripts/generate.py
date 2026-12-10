@@ -118,17 +118,17 @@ def project(p,name,lang,meta):
 
 
 def analytics(p,d):
-    b=panel(p,900,300)+heading(p,'05 / TELEMETRY','Developer analytics','GitHub activity and WakaTime — distinct measurement sources')
-    cal=d.get('calendar'); scan=d.get('scan'); waka=d.get('waka')
+    b=panel(p,900,220)+heading(p,'05 / TELEMETRY','Developer analytics','GitHub contribution and commit activity')
+    cal=d.get('calendar'); scan=d.get('scan')
     coverage='Awaiting first scan' if scan is None else (f"{scan['repos']} repositories • {scan['branches']} branches"+(' • partial' if scan['partial'] else ''))
-    tiles=[('CONTRIBUTIONS / 1Y',fmt(cal['total'] if cal else None),'GitHub contribution calendar'),('ALL-BRANCH COMMITS',fmt(scan['commits'] if scan else None),coverage),('CODING TIME / 7D',waka['total'] if waka else '—','WakaTime tracked coding activity'),('DAILY CODING AVG / 7D',waka['average'] if waka else '—','WakaTime tracked coding activity')]
+    tiles=[('CONTRIBUTIONS / 1Y',fmt(cal['total'] if cal else None),'GitHub contribution calendar'),('ALL-BRANCH COMMITS',fmt(scan['commits'] if scan else None),coverage)]
     for i,(label,val,note) in enumerate(tiles):
         x=26+(i%2)*429;y=101+(i//2)*80
         b+=rect(x,y,419,72,p['panel'],p['line'],11)+text(x+14,y+16,label,10,p['accent'],700,extra='letter-spacing=".7"')+text(x+14,y+42,val,26,p['text'],700)+text(x+14,y+60,short(note,55),12,p['muted'])
     status='First live update pending' if not d.get('updated') else 'Last run: '+d['updated']+' UTC'
-    b+=text(27,282,status,12,p['muted'])
-    if scan and scan.get('partial'): b+=text(873,282,'Partial commit coverage',12,p['accent'],700,'end')
-    return svg(900,300,b,'Developer analytics: '+ '; '.join(f'{a}: {v}' for a,v,n in tiles))
+    b+=text(27,202,status,12,p['muted'])
+    if scan and scan.get('partial'): b+=text(873,202,'Partial commit coverage',12,p['accent'],700,'end')
+    return svg(900,220,b,'Developer analytics: '+ '; '.join(f'{a}: {v}' for a,v,n in tiles))
 
 
 def landscape(p,d):
@@ -184,7 +184,7 @@ class GitHub:
 
 
 def collect():
-    d={'calendar':None,'scan':None,'waka':None,'projects':{},'updated':dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M')}
+    d={'calendar':None,'scan':None,'projects':{},'updated':dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M')}
     # GITHUB_TOKEN often cannot access user-level GraphQL. A separate read-only PAT is optional.
     api=GitHub(os.environ.get('PROFILE_READ_TOKEN') or os.environ.get('GITHUB_TOKEN'))
     try:
@@ -228,15 +228,6 @@ def collect():
             meta,_=api.get('/repos/'+USER+'/'+name)
             if not meta.get('private'): d['projects'][name]={'stars':meta['stargazers_count'],'language':meta.get('language') or lang}
         except (ApiError,KeyError): pass
-    key=os.environ.get('WAKATIME_ACCESS_TOKEN','')
-    if key:
-        req=urllib.request.Request('https://wakatime.com/api/v1/users/current/stats/last_7_days',headers={'Authorization':'Bearer '+key,'User-Agent':'midnight-glass-profile'})
-        try:
-            with urllib.request.urlopen(req,timeout=40) as res: stats=json.load(res)['data']
-            if stats.get('is_up_to_date',True) and isinstance(stats.get('human_readable_total'),str) and isinstance(stats.get('human_readable_daily_average'),str):
-                d['waka']={'total':short(stats['human_readable_total'],27),'average':short(stats['human_readable_daily_average'],27)}
-            else: print('WakaTime statistics not ready.')
-        except (OSError,ValueError,KeyError,TypeError): print('WakaTime unavailable; check read_stats token and tracked activity.')
     return d
 
 

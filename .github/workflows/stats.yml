@@ -25,7 +25,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_READ_TOKEN: ${{ secrets.PROFILE_READ_TOKEN }}
           PROFILE_EXTRA_REPOS: ${{ secrets.PROFILE_EXTRA_REPOS }}
-          WAKATIME_ACCESS_TOKEN: ${{ secrets.WAKATIME_ACCESS_TOKEN }}
         run: python3 scripts/generate.py
 
       - name: Publish generated assets

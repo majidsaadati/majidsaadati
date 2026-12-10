@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+          width="160" height="46" viewBox="0 0 160 46">
+          <rect x="1" y="1" width="158" height="44"
+            rx="10" fill="#172638" stroke="#34536D"/>
+          <text x="22" y="29" text-anchor="middle"
+            font-family="Arial,sans-serif" font-size="18"
+            font-weight="bold" fill="#7DD3FC">𝕏</text>
+          <text x="43" y="28"
+            font-family="Arial,sans-serif" font-size="13"
+            font-weight="bold" fill="#E2E8F0">X</text>
+        </svg>

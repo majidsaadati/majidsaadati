@@ -10,7 +10,10 @@
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/majidsaadati) · [Telegram](https://t.me/Majidsaadatii) · [X](https://x.com/MajidSaadatii) · [KIFPOOL.ME](https://kifpool.me)
+<a href="https://www.linkedin.com/in/majidsaadati"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/social-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/social-linkedin-light.svg"><img src="./assets/social-linkedin-dark.svg" alt="LinkedIn" width="145"></picture></a>
+<a href="https://t.me/Majidsaadatii"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/social-telegram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/social-telegram-light.svg"><img src="./assets/social-telegram-dark.svg" alt="Telegram" width="145"></picture></a>
+<a href="https://x.com/MajidSaadatii"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/social-x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/social-x-light.svg"><img src="./assets/social-x-dark.svg" alt="X" width="145"></picture></a>
+<a href="https://kifpool.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/social-kifpool-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/social-kifpool-light.svg"><img src="./assets/social-kifpool-dark.svg" alt="KIFPOOL.ME" width="145"></picture></a>
 
 </div>
 
